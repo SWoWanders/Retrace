@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.retrace",
+  "appName": "Retrace",
+  "webDir": "www",
+  "backgroundColor": "#0B0F17",
+  "android": {
+    "allowMixedContent": false
+  }
+}
